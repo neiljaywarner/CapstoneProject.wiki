@@ -1,6 +1,10 @@
 Welcome to the CapstoneProject wiki
 
 - This will serve as the prototype for disciplestoday.org Android app.
+* Proof of concept screenshot
+![](https://cloud.githubusercontent.com/assets/3019617/15598196/54db8060-239d-11e6-9436-1b6b65f5ea9b.png)
+
+
 
 
 ----
